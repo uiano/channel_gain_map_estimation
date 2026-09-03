@@ -5,8 +5,6 @@ P. Dhara and D. Romero, ["Learning the channel gain from anywhere to anywhere vi
 # Instructions
 
 After cloning the repository (channel_gain_map_estimation), follow the following instructions:
-```markdown
-```
 
 ```bash
 cd gsim
@@ -34,7 +32,7 @@ git switch flexible_training
 cd ..
 ```
 
-One may need to install additional packages through pip or conda. 
+One may need to install additional packages through **pip** or **conda**. 
 
 ## Run experiment
 The methods ExperimentSet.experiment_xxxx in the experiments.cg_map_exeriments.py file are for different experiments. For example, experiment_3215 plots the true and estimated tomographic maps. To run an experiment experiment_xxxx, execute the following:
